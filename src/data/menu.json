@@ -1,0 +1,353 @@
+[
+  {
+    "id": 1,
+    "name": "Idli Sambar",
+    "category": "Breakfast",
+    "price": 60,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Soft steamed rice cakes served with hot lentil sambar and coconut chutney.",
+    "spiceLevel": "Mild",
+    "prepTime": "12 mins",
+    "serving": "3 pcs + bowls",
+    "tags": [
+      "idli",
+      "sambar",
+      "south indian",
+      "tiffin",
+      "steamed",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Masala Dosa",
+    "category": "Breakfast",
+    "price": 90,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Crispy golden crepe stuffed with spiced potato masala, sambar, and chutneys.",
+    "spiceLevel": "Medium",
+    "prepTime": "15 mins",
+    "serving": "1 dosa + bowls",
+    "tags": [
+      "dosa",
+      "masala dosa",
+      "south indian",
+      "tiffin",
+      "crispy",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Rava Upma",
+    "category": "Breakfast",
+    "price": 55,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Savory roasted semolina tempered with mustard seeds, cashews, curry leaves, and veggies.",
+    "spiceLevel": "Mild",
+    "prepTime": "10 mins",
+    "serving": "1 bowl + chutney",
+    "tags": [
+      "upma",
+      "rava",
+      "south indian",
+      "tiffin",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Medu Vada",
+    "category": "Breakfast",
+    "price": 65,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Crispy golden lentil doughnuts paired with spicy sambar and fresh coconut chutney.",
+    "spiceLevel": "Medium",
+    "prepTime": "12 mins",
+    "serving": "2 pcs + bowls",
+    "tags": [
+      "vada",
+      "medu vada",
+      "garelu",
+      "south indian",
+      "tiffin",
+      "crispy",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Paneer Butter Masala",
+    "category": "Mains",
+    "price": 220,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Cottage cheese cubes simmered in a rich, velvety tomato-butter gravy.",
+    "spiceLevel": "Medium",
+    "prepTime": "20 mins",
+    "serving": "300 ml tiffin",
+    "tags": [
+      "paneer",
+      "curry",
+      "north indian",
+      "gravy",
+      "butter masala"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Chicken Biryani",
+    "category": "Mains",
+    "price": 260,
+    "isVeg": false,
+    "isAvailable": true,
+    "description": "Fragrant basmati rice layered with marinated chicken, saffron, and whole spices.",
+    "spiceLevel": "Spicy",
+    "prepTime": "25 mins",
+    "serving": "450 g handi",
+    "tags": [
+      "biryani",
+      "chicken",
+      "hyderabadi",
+      "rice",
+      "spicy",
+      "non veg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Veg Fried Rice",
+    "category": "Mains",
+    "price": 160,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Wok-tossed rice with carrots, green peas, spring onions, and mild soy seasoning.",
+    "spiceLevel": "Mild",
+    "prepTime": "15 mins",
+    "serving": "400 g box",
+    "tags": [
+      "fried rice",
+      "veg",
+      "chinese",
+      "indo chinese",
+      "rice"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Egg Curry",
+    "category": "Mains",
+    "price": 180,
+    "isVeg": false,
+    "isAvailable": false,
+    "description": "Boiled eggs in a homestyle onion-tomato masala gravy.",
+    "spiceLevel": "Medium",
+    "prepTime": "20 mins",
+    "serving": "300 ml tiffin",
+    "tags": [
+      "egg",
+      "curry",
+      "egg curry",
+      "sold out"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Butter Garlic Naan",
+    "category": "Mains",
+    "price": 50,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Soft tandoor-baked flatbread brushed with melted butter, roasted garlic, and coriander.",
+    "spiceLevel": "Mild",
+    "prepTime": "10 mins",
+    "serving": "2 pcs",
+    "tags": [
+      "naan",
+      "roti",
+      "garlic naan",
+      "bread",
+      "north indian"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Mutton Rogan Josh",
+    "category": "Mains",
+    "price": 320,
+    "isVeg": false,
+    "isAvailable": true,
+    "description": "Slow-cooked tender mutton in an aromatic Kashmiri red chili and yogurt curry.",
+    "spiceLevel": "Spicy",
+    "prepTime": "30 mins",
+    "serving": "350 ml handi",
+    "tags": [
+      "mutton",
+      "rogan josh",
+      "kashmiri",
+      "curry",
+      "spicy",
+      "non veg"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "price": 70,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Warm milk-solid dumplings soaked in cardamom and rose-scented syrup.",
+    "spiceLevel": "Sweet",
+    "prepTime": "10 mins",
+    "serving": "4 pcs",
+    "tags": [
+      "gulab jamun",
+      "sweet",
+      "dessert",
+      "syrup"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Rasmalai",
+    "category": "Desserts",
+    "price": 95,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Chilled cottage cheese discs soaked in saffron-cardamom milk and topped with pistachios.",
+    "spiceLevel": "Sweet",
+    "prepTime": "8 mins",
+    "serving": "2 pcs + rabri",
+    "tags": [
+      "rasmalai",
+      "sweet",
+      "dessert",
+      "malai",
+      "festive"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Filter Coffee",
+    "category": "Drinks",
+    "price": 40,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Frothy South Indian decoction coffee brewed with fresh milk.",
+    "spiceLevel": "None",
+    "prepTime": "8 mins",
+    "serving": "150 ml flask",
+    "tags": [
+      "coffee",
+      "filter coffee",
+      "south indian",
+      "hot drink",
+      "beverage"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Mango Lassi",
+    "category": "Drinks",
+    "price": 80,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Chilled yogurt blended with ripe Alphonso mango pulp and a hint of cardamom.",
+    "spiceLevel": "Sweet",
+    "prepTime": "8 mins",
+    "serving": "250 ml bottle",
+    "tags": [
+      "lassi",
+      "mango",
+      "cold drink",
+      "sweet",
+      "beverage"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Masala Chai",
+    "category": "Drinks",
+    "price": 35,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Strong Assam tea simmered with crushed ginger, green cardamom, and creamy milk.",
+    "spiceLevel": "Mild",
+    "prepTime": "7 mins",
+    "serving": "150 ml kulhad",
+    "tags": [
+      "chai",
+      "tea",
+      "masala chai",
+      "hot drink",
+      "beverage"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Mysore Bonda",
+    "category": "Breakfast",
+    "price": 50,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Crispy golden South Indian urad dal fritters served hot with coconut chutney and sambar.",
+    "spiceLevel": "Mild",
+    "prepTime": "12 mins",
+    "serving": "4 pcs + bowls",
+    "tags": [
+      "bonda",
+      "mysore bonda",
+      "mysore bajji",
+      "bajji",
+      "snack",
+      "tiffin",
+      "south indian",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Puri Bhaji",
+    "category": "Breakfast",
+    "price": 75,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Puffy golden whole-wheat puris paired with homestyle spiced potato masala curry.",
+    "spiceLevel": "Medium",
+    "prepTime": "14 mins",
+    "serving": "3 puris + curry",
+    "tags": [
+      "puri",
+      "poori",
+      "bhaji",
+      "aloo",
+      "tiffin",
+      "breakfast"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Punjabi Samosa",
+    "category": "Breakfast",
+    "price": 45,
+    "isVeg": true,
+    "isAvailable": true,
+    "description": "Flaky crispy pastry stuffed with spiced potatoes and green peas, served with mint chutney.",
+    "spiceLevel": "Medium",
+    "prepTime": "10 mins",
+    "serving": "2 pcs + chutney",
+    "tags": [
+      "samosa",
+      "snack",
+      "evening snack",
+      "crispy",
+      "chaat",
+      "tiffin"
+    ]
+  }
+]
